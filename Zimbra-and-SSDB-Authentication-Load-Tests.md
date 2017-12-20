@@ -1,4 +1,4 @@
-# Small SSDB Test
+# Single VM SSDB Test
 ## Environment
 * All nodes are VMWare Virtual Machines with 2197.455 MHz virtual CPUs on 10Gb network.
 * All users are in the same domain
