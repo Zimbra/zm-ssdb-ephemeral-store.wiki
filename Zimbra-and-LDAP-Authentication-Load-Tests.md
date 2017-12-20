@@ -37,7 +37,7 @@ The sustainability of the LDAP ephemeral data is very questionable in its curren
 
 ## Test results
 ### Single user 10,000 authentications
-Running the test scenario with a single user account 10,000 times. Performance of login requests degrades as more values are stored in LDAP. At the beginning of the test average request turn-around time is 3.8ms. By the end of the test, the turn-around time degrades to **59.8ms**.
+Running the test scenario with a single user account 10,000 times. Performance of login requests degrades as more values are stored in LDAP. At the beginning of the test average request turn-around time is 3.8ms. By the end of the test, average turn-around time degrades to **59.8ms**.
 
 ### LDAP Freelist
 LDAP is increasing LMDB free table usage as token count increases. The following table summarizes freelist status of LDAP database before and after the tests
@@ -52,7 +52,7 @@ LDAP is increasing LMDB free table usage as token count increases. The following
 |Free pages|241|**4457**|
 
 ### 10 users 10,000 authentications each
-Running the test scenario with 10 user accounts 10,000 times. Performance of login requests degrades as more values are stored in LDAP. At the beginning of the test average request turn-around time is 13.13ms. By the end of the test, the turn-around time degrades to **75.56ms**.
+Running the test scenario with 10 user accounts 10,000 times. Performance of login requests degrades as more values are stored in LDAP. At the beginning of the test average request turn-around time is 13.13ms. By the end of the test, average turn-around time degrades to **75.56ms**.
 
 ### LDAP Freelist
 LDAP is increasing LMDB free table usage as token count increases. The following table summarizes freelist status of LDAP database before and after the tests. Note, that even after expired tokens are deleted from LDAP, number free pages does not go down.
