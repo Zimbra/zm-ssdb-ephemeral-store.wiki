@@ -51,4 +51,19 @@ LDAP is increasing LMDB free table usage as token count increases. The following
 |Entries|9|5|
 |Free pages|241|**4457**|
 
+### 10 users 10,000 authentications each
+Running the test scenario with 10 user accounts 10,000 times. Performance of login requests degrades as more values are stored in LDAP. At the beginning of the test average request turn-around time is 13.13ms. By the end of the test, the turn-around time degrades to **75.56ms**. Throughput starts at **13,776 requests per second** and goes down to **4,065 requests per second**.
+
+### LDAP Freelist
+LDAP is increasing LMDB free table usage as token count increases. The following table summarizes freelist status of LDAP database before and after the tests. Note, that even after expired tokens are deleted from LDAP, number free pages does not go down.
+
+| Metric | Before | After |
+|--------|--------|-------|
+|Tree depth|1|1|
+|Branch pages|0|0|
+|Leaf pages|1|1|
+|Overflow pages|10|**45**|
+|Entries|5|20|
+|Free pages|4457|**19560**|
+
 
