@@ -16,6 +16,11 @@
 ## Test scenario
 JMeter is used to load Zimbra Web Client login page, submit login and password to the login form, extract authentication tokens and submit a subsequent GetAccountInfoRequest to SOAP API using the extracted authentication tokens. 
 The test takes 15-30 minutes to run.
+* Every login generates a new CSRF token.
+* Every login generates a new AuthToken.
+* CSRF and AuthTokens are stored as expiring KV pairs and SSDB deletes them when they expire
+* Each AuthToken is about 38 Bytes.
+* Each CSRFToken is about 214 Bytes.
 
 ## Test results
 ### Single user, 1,000 authentications
