@@ -24,7 +24,7 @@ The test takes 15-30 minutes to run.
 * Each AuthToken is about 38 Bytes.
 * Each CSRFToken is about 214 Bytes.
 
-## Concerns related to the LDAP implementation.
+## Concerns related to current LDAP-based implementation.
 * CSRF and AuthTokens are removed by mailboxd when they expire but the entire value is updated (big writes to LDAP).
 * Every time a new CSRF or AuthToken is generated the entire value is updated (big writes to LDAP).
 * A account with about ~30,000 CSRF and AuthToken values has a entry larger than 9M.
