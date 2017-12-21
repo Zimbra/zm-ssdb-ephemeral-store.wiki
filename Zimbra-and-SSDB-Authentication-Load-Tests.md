@@ -3,10 +3,11 @@
 * All nodes are VMWare Virtual Machines with 2197.455 MHz virtual CPUs on 10Gb network.
 * All users are in the same domain
 * Mailboxes are split evenly between two mailbox nodes (mailbox1 and mailbox2)
+* SSDB version 1.9.5 was used for testing
 
 | Host  | OS       | Zimbra Version | Services  | vCPU Cores | Memory | Storage |
 |-------|----------|----------------|-----------|------------|--------|---------|
-| SSDB  |CentOS 6.9|             |ssdb       |1           | 2Gb    | 100GB    |
+| SSDB  |CentOS 6.9|             |ssdb 1.9.5    |1           | 2Gb    | 100GB    |
 | LDAP1 |CentOS 6.9|8.8.6_GA_1905|stats, ldap|4           | 8Gb    | 100GB    |
 | LDAP2 |CentOS 6.9|8.8.6_GA_1905|stats, ldap|8           | 16Gb   | 100GB    |
 | MTA   |CentOS 6.9|8.8.6_GA_1905|amavis, AS/AV, opendkim, logger, memcached, mta, convertd, dnscache, stats, proxy, snmp, spell|8           | 16Gb   | 100GB    |
